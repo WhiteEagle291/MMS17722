@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MMS17722.Client/MMS17722.Client.csproj" />
+  <Project Path="MMS17722.Server/MMS17722.Server.csproj" />
+  <Project Path="MMS17722.Shared/MMS17722.Shared.csproj" />
+  <Project Path="MMS17722.Tests/MMS17722.Tests.csproj" />
+</Solution>
